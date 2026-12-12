@@ -2,13 +2,13 @@
 // The date used to live in RegisterSection.astro in two places, which is how a
 // stale date silently closed registration twice. Everything reads it from here now.
 //
-// Third Webinar: Thursday, November 26 at 7:00 PM. Lebanon is UTC+2 in
-// November — the clocks already changed back on Oct 25, well before this date.
-export const WEBINAR_START = '2026-11-26 19:00:00';
-export const WEBINAR_START_ISO = '2026-11-26T19:00:00+02:00';
+// Christmas Offer cycle: Wednesday, December 16 at 7:00 PM. Lebanon stays at
+// UTC+2 through winter, same offset as the Third Webinar before it.
+export const WEBINAR_START = '2026-12-16 19:00:00';
+export const WEBINAR_START_ISO = '2026-12-16T19:00:00+02:00';
 
 /** Human-readable, for body copy. */
-export const WEBINAR_WHEN = 'Thursday, November 26 at 7:00 PM';
+export const WEBINAR_WHEN = 'Wednesday, December 16 at 7:00 PM';
 
 /**
  * How many seats the page sells, and the point past which a registration stops
@@ -86,7 +86,7 @@ export function currentDayListId(now: Date = new Date()): number {
 }
 
 /** 90-minute slot, in the UTC basic format Google Calendar expects. */
-export const WEBINAR_GCAL_DATES = '20261126T170000Z/20261126T183000Z';
+export const WEBINAR_GCAL_DATES = '20261216T170000Z/20261216T183000Z';
 
 export const WEBINAR_GCAL_URL =
   'https://calendar.google.com/calendar/render?action=TEMPLATE' +
