@@ -56,12 +56,9 @@ export const BREVO_ENABLED = true;
  * day with no entry of its own keeps using the most recent one that does,
  * rather than leaving that day's registrants with no list at all.
  */
-const CAMPAIGN_START_DATE = '2026-11-23'; // Day 1
+const CAMPAIGN_START_DATE = '2026-12-13'; // Day 1 of the Christmas Offer cycle
 const DAY_LIST_IDS: Record<number, number> = {
-  1: 29, // 23 Nov
-  2: 30, // 24 Nov
-  3: 31, // 25 Nov
-  4: 32, // 26 Nov
+  1: 35, // 13 Dec
 };
 
 export function currentDayListId(now: Date = new Date()): number {
