@@ -60,6 +60,7 @@ const CAMPAIGN_START_DATE = '2026-12-13'; // Day 1 of the Christmas Offer cycle
 const DAY_LIST_IDS: Record<number, number> = {
   1: 35, // 13 Dec
   2: 36, // 14 Dec
+  3: 37, // 15 Dec
 };
 
 export function currentDayListId(now: Date = new Date()): number {
