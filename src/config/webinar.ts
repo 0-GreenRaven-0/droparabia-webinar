@@ -61,6 +61,7 @@ const DAY_LIST_IDS: Record<number, number> = {
   1: 35, // 13 Dec
   2: 36, // 14 Dec
   3: 37, // 15 Dec
+  4: 38, // 16 Dec
 };
 
 export function currentDayListId(now: Date = new Date()): number {
