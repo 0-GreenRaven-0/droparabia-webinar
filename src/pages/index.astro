@@ -10,11 +10,9 @@ import GtmNoscript from '../components/GtmNoscript.astro';
 import MetaPixel from '../components/MetaPixel.astro';
 import MetaPixelNoscript from '../components/MetaPixelNoscript.astro';
 import MetaEvents from '../components/MetaEvents.astro';
-import { WEBINAR_START_ISO, SOCIAL_INSTAGRAM, SOCIAL_THREADS, SOCIAL_YOUTUBE } from '../config/webinar';
+import { SOCIAL_INSTAGRAM, SOCIAL_THREADS, SOCIAL_YOUTUBE } from '../config/webinar';
 import { SI_INSTAGRAM, SI_THREADS, SI_YOUTUBE } from '../config/icons';
 import { META_PIXEL_ID } from '../config/meta';
-
-const ZOOM_URL = 'https://us06web.zoom.us/j/87931489323?pwd=hmEoaE6b3cxoNlHSTjTQYwRqf1HQEu.1';
 ---
 
 <html lang="en">
@@ -71,15 +69,10 @@ The No-Stock Blueprint
 </button>
 </div>
 
-<div style="display: flex; flex-direction: column; align-items: center; gap: 6px; color: #0D0D2B; margin-bottom: 20px">
-<span style="font-size: 14px; font-weight: 700" id="cd-label">Training starts in:</span>
-<div style="display: flex; align-items: baseline; justify-content: center; flex-wrap: wrap; gap: 16px">
-<span style="display: inline-flex; align-items: baseline; gap: 4px"><b style="font-family: 'IBrand', sans-serif; font-weight: 400; font-size: 38px; line-height: 1; min-width: 2ch; text-align: right; font-variant-numeric: tabular-nums" id="cd-d">00</b><i style="font-style: normal; font-size: 15px; font-weight: 700; opacity: 0.85">d</i></span>
-<span style="display: inline-flex; align-items: baseline; gap: 4px"><b style="font-family: 'IBrand', sans-serif; font-weight: 400; font-size: 38px; line-height: 1; min-width: 2ch; text-align: right; font-variant-numeric: tabular-nums" id="cd-h">00</b><i style="font-style: normal; font-size: 15px; font-weight: 700; opacity: 0.85">h</i></span>
-<span style="display: inline-flex; align-items: baseline; gap: 4px"><b style="font-family: 'IBrand', sans-serif; font-weight: 400; font-size: 38px; line-height: 1; min-width: 2ch; text-align: right; font-variant-numeric: tabular-nums" id="cd-m">00</b><i style="font-style: normal; font-size: 15px; font-weight: 700; opacity: 0.85">m</i></span>
-<span style="display: inline-flex; align-items: baseline; gap: 4px"><b style="font-family: 'IBrand', sans-serif; font-weight: 400; font-size: 38px; line-height: 1; min-width: 2ch; text-align: right; font-variant-numeric: tabular-nums" id="cd-s">00</b><i style="font-style: normal; font-size: 15px; font-weight: 700; opacity: 0.85">s</i></span>
-</div>
-<span style="color: #001EFF; font-weight: 700; font-size: 15px; margin-top: 4px">Wednesday 16 Dec 7 PM Beirut Time</span>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 10px; color: #0D0D2B; margin-bottom: 20px">
+<span style="display: flex; align-items: center; gap: 10px; background: #8A91A8; color: #FFFFFF; font-weight: 800; font-size: 16px; letter-spacing: 0.02em; border-radius: 999px; padding: 12px 22px">
+THE TRAINING HAS ENDED
+</span>
 </div>
 </div>
 <div class="da-rest">
@@ -97,7 +90,7 @@ The No-Stock Blueprint
 <p style="font-size: 17px; line-height: 1.65; color: #0D0D2B; font-weight: 700; margin: 0">This isn't a "you" problem. It's an infrastructure problem. And it's already solved.</p>
 </div>
 
-<a href="#register" class="da-mcta da-cta-live"><span class="da-cta-text">Save My Free Seat</span> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"></path><path d="M6 11l6-6 6 6"></path></svg></a>
+<span class="da-mcta" style="opacity: 0.55; cursor: default">REGISTRATION IS CLOSED</span>
 <h2 style="font-family: 'IBrand', sans-serif; font-weight: 700; font-size: 30px; margin: 0 0 12px; color: #0D0D2B">What You'll Learn:</h2>
 <p style="font-size: 17px; line-height: 1.6; color: #44506A; margin: 0 0 22px">In this free live training, Majd breaks down the Droparabia E-Commerce Infrastructure System, the same setup 800+ users are running right now.</p>
 <div class="da-lessons">
@@ -128,7 +121,7 @@ The No-Stock Blueprint
 </div>
 </div>
 
-<a href="#register" class="da-mcta da-cta-live"><span class="da-cta-text">Save My Free Seat</span> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"></path><path d="M6 11l6-6 6 6"></path></svg></a>
+<span class="da-mcta" style="opacity: 0.55; cursor: default">REGISTRATION IS CLOSED</span>
 <div style="background: #FFFFFF; border: 1px solid #DDE3F5; border-radius: 18px; padding: 30px 32px; margin-bottom: 24px; box-shadow: 0 10px 30px rgba(0,30,255,0.06)">
 <h2 style="font-family: 'IBrand', sans-serif; font-weight: 700; font-size: 26px; margin: 0 0 18px; color: #0D0D2B">Who This Is For</h2>
 <div style="display: flex; flex-direction: column; gap: 14px">
@@ -143,14 +136,13 @@ The No-Stock Blueprint
 </div>
 
 <div class="da-side" id="register">
-<a href="#da-form" class="da-cta-live" style="display: flex; align-items: center; justify-content: center; gap: 10px; background: #001EFF; color: #FFFFFF; text-decoration: none; font-weight: 800; font-size: 15px; border-radius: 10px; padding: 12px 16px; margin: 0 0 14px">
-<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
-<span class="da-cta-text">Save your free seat</span>
-<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
-</a>
 <div class="da-card" style="background: #FFFFFF; color: #0D0D2B; border-radius: 18px; padding: 26px 24px; border: 2px solid #001EFF; box-shadow: 0 20px 50px rgba(0,30,255,0.16)">
 <div id="da-form-wrap">
-<form id="da-form" class="da-form" style="display: flex; flex-direction: column; gap: 14px">
+<div style="text-align: center; padding: 8px 0 22px">
+<h2 style="font-family: 'IBrand', sans-serif; font-weight: 800; font-size: 24px; line-height: 1.2; margin: 0 0 10px; color: #0D0D2B">Registration Is Closed</h2>
+<p style="font-size: 16px; line-height: 1.55; color: #44506A; margin: 0">The training has ended.</p>
+</div>
+<form id="da-form" class="da-form" style="display: none" aria-hidden="true">
 <div><label for="da-fn" style="display: block; font-size: 13px; font-weight: 700; margin-bottom: 6px">First Name</label><input id="da-fn" class="da-input" type="text" placeholder="Enter your first name" required="required"></div>
 <div class="da-lname"><label for="da-ln" style="display: block; font-size: 13px; font-weight: 700; margin-bottom: 6px">Last Name</label><input id="da-ln" class="da-input" type="text" placeholder="Enter your last name"></div>
 <div><label for="da-em" style="display: block; font-size: 13px; font-weight: 700; margin-bottom: 6px">Email Address</label><input id="da-em" class="da-input" type="email" placeholder="you@email.com" required="required"></div>
@@ -459,39 +451,6 @@ The No-Stock Blueprint
     } catch (_) {
       // Private mode or blocked storage: the submit handler still reads the URL.
     }
-  })();
-</script>
-
-<script is:inline define:vars={{ EVENT_DATE: WEBINAR_START_ISO, ZOOM_URL }}>
-  (function () {
-    var t = new Date(EVENT_DATE).getTime();
-    var isLive = false;
-    function p(n) { return String(n).padStart(2, '0'); }
-    function goLive() {
-      isLive = true;
-      var label = document.getElementById('cd-label');
-      if (label) label.textContent = "We're live — join now:";
-      document.querySelectorAll('.da-cta-live').forEach(function (el) {
-        el.href = ZOOM_URL;
-        el.target = '_blank';
-        el.rel = 'noopener';
-        var text = el.querySelector('.da-cta-text');
-        if (text) text.textContent = 'Join Now — We\'re Live';
-      });
-    }
-    function tick() {
-      var x = Math.max(0, Math.floor((t - Date.now()) / 1000));
-      var d = Math.floor(x / 86400); x -= d * 86400;
-      var h = Math.floor(x / 3600);  x -= h * 3600;
-      var m = Math.floor(x / 60);
-      document.getElementById('cd-d').textContent = p(d);
-      document.getElementById('cd-h').textContent = p(h);
-      document.getElementById('cd-m').textContent = p(m);
-      document.getElementById('cd-s').textContent = p(x - m * 60);
-      if (!isLive && Date.now() >= t) goLive();
-    }
-    if (Date.now() >= t) goLive();
-    tick(); setInterval(tick, 1000);
   })();
 </script>
 
